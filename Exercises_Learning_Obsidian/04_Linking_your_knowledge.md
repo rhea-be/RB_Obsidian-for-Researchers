@@ -35,7 +35,7 @@ AND
   *A link titled "Feline gravity manipulation" should now appear. You'll notice that its color is lighter compared to the other links. This is because the note for this header hasn't been created yet.*
 
 3. **Click on the link**, and a new tab will open where Obsidian will automatically generate the note.
-4. **Expand the right sidebar** → **click on backlinks** *Here, you can view all the backlinks to your note. Currently, you will see the mention in your daily note.*
+4. **Expand the right sidebar** → **click on backlinks** (*Here, you can view all the backlinks to your note. Currently, you will see the mention in your daily note.*)
 
 ![5_expand_right_sidebar](https://github.com/user-attachments/assets/3cd8e55e-9b86-4280-bada-87cb2a42969c)
 
